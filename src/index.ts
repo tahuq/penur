@@ -1,5 +1,5 @@
 // penur: rdate report
-export const VERSION = "0.3.6";
+export const VERSION = "0.3.7";
 
 export function run(argv: string[]): number {
   if (argv.length === 0) {
@@ -20,3 +20,5 @@ export function run(argv: string[]): number {
 // step 5: internal refactor, no change to output
 
 // step 6: internal refactor, no change to output
+
+// step 7: internal refactor, no change to output
